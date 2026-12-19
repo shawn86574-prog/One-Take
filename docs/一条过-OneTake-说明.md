@@ -282,8 +282,8 @@
 | 首装依赖问卷 | 新主机首跑 6 问，未答复按探测失败处理 | 已写入 |
 | 品牌命名 | 定名「一条过 · OneTake」，写入看板与 SKILL 标题/描述 | 已写入 |
 | 案例截图 | 八部案例（含《灌篮高手》真人 MV、浪客剑心换人、迪士尼在制短片取白模）、13 张截图，每部附立项原话 | 已加入 |
-| GitHub | 仓库 ai-film-director（Public），待 SSH 地址后推送 | 待推送 |
+| GitHub | 仓库 One-Take（Public）已推送，main 跟踪 origin；看板与截图在 docs/ | 已上线 |
 
 ---
 
-*生成于 2026-12-20 · 一条过 OneTake · 源项目 `~/.trae-cn/skills/ai-film-prompt-director` · 提交 15aec3a · 截图取自本地已完成项目产出目录*
+*生成于 2026-12-20 · 一条过 OneTake · 源项目 `~/.trae-cn/skills/ai-film-prompt-director` · 提交 26561c1 · 截图取自本地已完成项目产出目录*
