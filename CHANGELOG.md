@@ -10,6 +10,7 @@
 - **`assets/stage-ledger-template.json`**：新增 `asset_versions` 资产版本登记（schema：asset_id/kind/version/path/sha256/supersedes/updated_at）与 `asset_naming_rule` 命名规范；可复用资产未登记不得交付。
 - **`README.md`**：版本与结构树同步（2.25.0 → 2.27.0）。
 - **跨主机可移植性**：`SKILL.md` 新增 §0.0.4 环境自检（P0，S0 必做）——探测网关/车道拓扑/工作流 ID/校验器/预演工具链/剪辑后端/台账可写六项，失败分级阻断或降级并留痕，禁止按作者主机假设静默执行；S0 清单同步加入自检首动作；`stage-ledger-template.json` 新增 `host_profile`（schema + 规则）。
+- **首装依赖问卷**：`SKILL.md` §0.0.4 新增 6 问——新主机首跑先问 USER 再开工：①网关拓扑 ②工作流库+声音模型权重 ③python3 ④ffmpeg/ffprobe ⑤灰模预演 ⑥剪辑后端；答案写入 `host_profile`，未获答复按探测失败处理。
 
 ## 2.26.1 — 2026-12-18
 
