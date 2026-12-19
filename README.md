@@ -1,4 +1,6 @@
-# AI Film Prompt Director v2.27.0
+# 一条过 · OneTake（AI Film Prompt Director）v2.27.0
+
+> 案例看板：[docs/看板.html](docs/看板.html) ｜ 说明：[docs/一条过-OneTake-说明.md](docs/一条过-OneTake-说明.md)
 
 通用 AI 电影导演 Skill + MiniMax H3 专属提示词编译器。支持创意访谈、小说/大纲转剧本、剧本结构检索与体检（钩子/六层人物/张力/反俗套）、阶段锁稿台账、剧本/表演/调度、多机位轴线/景别/镜头语言匹配、八种转场与六种运镜提示词、本地 C++ 灰模运动预演、人物/场景/道具资产圣经与来源分级、分镜、跨 Clip 尾态推理/重叠生成/剪辑接戏、参考素材语义映射、连续性、BGM/对白/音效规划、模型提示词适配、成片 QC、多 Agent 岗位交接与成片包装（字幕/调色/平台适配与 AIGC 标注）；针对 H3 加入 T2VA、I2VA、FL2VA、L2VA、Ref2VA 五类专属结构、标签和静态校验。
 
