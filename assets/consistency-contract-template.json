@@ -1,0 +1,75 @@
+{
+  "shot_id": "SH02",
+  "scene_id": "SC01",
+  "status": "draft",
+  "characters": [
+    {
+      "id": "CHEN",
+      "version": "v3",
+      "face_ref": "refs/CHEN_face_v3.png",
+      "face_hash": "sha256:...",
+      "body_ref": "refs/CHEN_body_v3.png",
+      "body_hash": "sha256:..."
+    }
+  ],
+  "costumes": [
+    {
+      "id": "CHEN_COAT",
+      "version": "v2",
+      "garment": "loose wool overcoat",
+      "colors": ["#3A2A22", "#E8E1D5"],
+      "material": "wool",
+      "fit": "loose",
+      "state": "worn",
+      "damage_map": [
+        {
+          "part": "left sleeve",
+          "type": "tear",
+          "location": "forearm outer",
+          "severity": "minor"
+        }
+      ],
+      "transition_from": {
+        "previous_state": "pristine",
+        "cause": "SC01 fight",
+        "at": "SC01_shot_04"
+      },
+      "accessories": ["cloth bag"],
+      "refs": ["refs/CHEN_COAT_front_v2.png", "refs/CHEN_COAT_back_v2.png"],
+      "hashes": ["sha256:...", "sha256:..."]
+    }
+  ],
+  "look": {
+    "id": "LOOK_DAY_01",
+    "lut": "luts/show_day_01.cube",
+    "wb_k": 4200,
+    "black_level": 0.02,
+    "contrast": "medium",
+    "grain": "35mm fine",
+    "lens": "35mm",
+    "aperture": "T2.0",
+    "shutter": "1/48",
+    "iso": 800,
+    "hero_frame": "refs/SC01_hero_frame.png"
+  },
+  "voices": [
+    {
+      "id": "CHEN_VOICE",
+      "version": "v1",
+      "model": "voxcpm2",
+      "f0_median_hz": 110,
+      "f0_range_hz": [85, 140],
+      "formants_hz": [500, 1500],
+      "rate": 1.0,
+      "ref_audio": "audio/voice_ref/CHEN_v1.wav",
+      "ref_hash": "sha256:..."
+    }
+  ],
+  "lighting": {
+    "id": "DAY_4200K",
+    "key_dir": "camera-left-back",
+    "ratio": "4:1"
+  },
+  "refs": ["refs/SC01_layout.png"],
+  "notes": "status 必须是 locked 才能提交 H3"
+}

@@ -1,0 +1,46 @@
+{
+  "character_id": "CHEN",
+  "voice_id": "CHEN_VOICE",
+  "version": "v1",
+  "references": [
+    {
+      "ref_id": "REF_A",
+      "path": "audio/voice_ref/CHEN_A.wav",
+      "sha256": "sha256:...",
+      "duration_s": 12.4,
+      "f0_median_hz": 108,
+      "f0_range_hz": [85, 138],
+      "formants_hz": [500, 1480],
+      "rate_chars_per_s": 4.2,
+      "noise": "clean"
+    },
+    {
+      "ref_id": "REF_B",
+      "path": "audio/voice_ref/CHEN_B.wav",
+      "sha256": "sha256:...",
+      "duration_s": 10.8,
+      "f0_median_hz": 116,
+      "f0_range_hz": [92, 150],
+      "formants_hz": [520, 1560],
+      "rate_chars_per_s": 4.6,
+      "noise": "light room tone"
+    }
+  ],
+  "target": {
+    "f0_median_hz": 110,
+    "f0_range_hz": [85, 140],
+    "formants_hz": [505, 1500],
+    "rate_chars_per_s": 4.3
+  },
+  "selection": {
+    "mode": "primary_or_weighted",
+    "chosen": "REF_A",
+    "weights": {"REF_A": 1.0, "REF_B": 0.0},
+    "reason": "closest to character age/body/temperament; REF_B has room tone"
+  },
+  "test_results": [
+    {"ref_id": "REF_A", "f0_delta_semitones": 0.3, "formant_delta_pct": 1.0, "rate_delta_pct": 2.3, "listening": "pass"},
+    {"ref_id": "REF_B", "f0_delta_semitones": 0.9, "formant_delta_pct": 4.0, "rate_delta_pct": 7.0, "listening": "reserve"}
+  ],
+  "status": "aligned_pending_human_review"
+}

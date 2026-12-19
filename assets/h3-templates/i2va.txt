@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: [Shot 1] [Establish the opening frame, then describe action onset → continuous development → result/reaction. Preserve identity, clothing, key objects and spatial relationships from Picture 1.]
+
+overall_soundscape: [Ambience, physical action sounds, non-verbal human sounds.]
+
+non_diegetic_music: [Background score specification, or N/A.]

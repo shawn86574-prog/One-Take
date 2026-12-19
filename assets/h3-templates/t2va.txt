@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] [Global style and opening composition]. [Subject and environment]. [Primary action with clear beginning, direction, causality and end state]. [Camera behavior]. [Optional dialogue / diegetic sound cues].
+
+overall_soundscape: [1–4 concise English sentences covering ambience, physical action sounds and non-verbal human sounds; no dialogue or diegetic music repetition. Use N/A only for explicitly complete silence.]
+
+non_diegetic_music: [1–3 concise English sentences specifying instrumentation/timbre, speed, rhythm and dynamic changes; or N/A when no score is requested.]

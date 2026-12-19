@@ -1,0 +1,21 @@
+subject_definitions
+<Subject 1>: [Reusable character/object/scene/costume/style reference; define exactly what attributes transfer and what must not transfer.]
+<Picture 1>: [Actual keyframe/storyboard/composition anchor only; specify its shot/time role.]
+
+summary
+[reference generation] [brief requested result and effective duration].
+
+retention_analysis
+<Subject 1> (appears in [Shot 1]): fully_preserved - [exact attributes retained and exclusions].
+<Picture 1> (appears in [Shot 1]): fully_preserved - [frame/composition properties retained].
+
+detailed_description
+[One or two English sentences establishing global visual style, texture, lighting and color rules.]
+[Shot 1] [Composition, labeled reference entities, spatial arrangement, actions, camera, reactions and synchronized diegetic sounds.]
+[Shot 2] At 00:03.500, [Only if an actual cut occurs; preserve continuous state and reference labels.]
+
+overall_soundscape
+[1–4 English sentences for ambience, physical action and non-verbal human sounds; or N/A only for complete silence.]
+
+non_diegetic_music
+[1–3 English sentences for audience-only score; or N/A when no score is requested.]

@@ -1,0 +1,3 @@
+corpus_id,title,author_or_source,year,language,format,genre,structure_tags,beat_model,scene_count,dialogue_ratio,problem_tags,license,file_path,sha256,ingested_at,allowed_use,notes
+CRPS-001,示例·公版悲剧,William Shakespeare,1601,en,screenplay,tragedy,"three_act;revenge;delayed_action","five_act_turn",20,0.72,"weak_opening;villain_motive",PUBLIC_DOMAIN,corpus/public-domain/example.md,PENDING_SHA256,2026-12-10,STRUCTURE_ONLY,示例行：导入前替换路径与哈希；只借五幕转折位置
+CRPS-002,示例·用户原创短剧,USER_OWNED,2026,zh,screenplay,short_drama,"hook_per_30s;reversal","cold_open_3beat",60,0.65,"sagging_midpoint;payoff_density",USER_OWNED,corpus/user-owned/example.md,PENDING_SHA256,2026-12-10,STRUCTURE_ONLY,示例行：用户自有；不得外传

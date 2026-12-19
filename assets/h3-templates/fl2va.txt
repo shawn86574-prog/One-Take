@@ -1,0 +1,7 @@
+How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot N) aligns with the S.SS-second mark of the target video.
+
+integrated_multimodal_description: [Shot 1] [Opening frame state]. [Describe observable intermediate motion, object/pose changes, camera and environment evolution]. [Final shot reaches Picture 2 at the effective end time.]
+
+overall_soundscape: [Ambience, physical action sounds, non-verbal human sounds.]
+
+non_diegetic_music: [Background score specification, or N/A.]

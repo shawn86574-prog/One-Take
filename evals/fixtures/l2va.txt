@@ -1,0 +1,7 @@
+How the reference pictures align with the target video — <Picture 1> (from [Shot 1]) aligns with the 05.00-second mark of the target video.
+
+integrated_multimodal_description: [Shot 1] The door is initially closed; the camera tracks toward it as it opens and gradually reaches the final composition in <Picture 1>.
+
+overall_soundscape: A latch clicks and hinges creak over quiet room tone.
+
+non_diegetic_music: N/A

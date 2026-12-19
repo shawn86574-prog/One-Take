@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] A cinematic wide shot shows a red kite rising above a quiet beach as the camera tracks gently upward.
+
+overall_soundscape: Soft waves wash over sand while a light sea breeze moves through the grass.
+
+non_diegetic_music: A sparse acoustic guitar pattern at a slow tempo gradually fades.

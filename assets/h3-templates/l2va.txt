@@ -1,0 +1,7 @@
+How the reference pictures align with the target video — <Picture 1> (from [Shot N]) aligns with the S.SS-second mark of the target video.
+
+integrated_multimodal_description: [Shot 1] [Plausible earlier state]. [Describe explicit movement and transition path]. [Final shot gradually converges to <Picture 1> at the effective end time.]
+
+overall_soundscape: [Ambience, physical action sounds, non-verbal human sounds.]
+
+non_diegetic_music: [Background score specification, or N/A.]
