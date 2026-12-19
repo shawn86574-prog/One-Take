@@ -9,6 +9,7 @@
 - **`SKILL.md`**：版本 2.27.0；新增 §4.10 成片包装与平台交付（P0，三件套缺一不进 D1）；§7 参考索引与 §8 交付门同步新增字幕/调色/平台适配/资产版本四条硬性检查。
 - **`assets/stage-ledger-template.json`**：新增 `asset_versions` 资产版本登记（schema：asset_id/kind/version/path/sha256/supersedes/updated_at）与 `asset_naming_rule` 命名规范；可复用资产未登记不得交付。
 - **`README.md`**：版本与结构树同步（2.25.0 → 2.27.0）。
+- **跨主机可移植性**：`SKILL.md` 新增 §0.0.4 环境自检（P0，S0 必做）——探测网关/车道拓扑/工作流 ID/校验器/预演工具链/剪辑后端/台账可写六项，失败分级阻断或降级并留痕，禁止按作者主机假设静默执行；S0 清单同步加入自检首动作；`stage-ledger-template.json` 新增 `host_profile`（schema + 规则）。
 
 ## 2.26.1 — 2026-12-18
 

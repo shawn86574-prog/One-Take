@@ -28,13 +28,25 @@
     "updated_at": "ISO 时间"
   },
   "asset_versions": [],
+  "host_profile_schema": {
+    "checked_at": "自检时间 ISO",
+    "gateway": "网关可达性/入口/车道拓扑实际值",
+    "workflows": "本机可用 workflow_id 清单与版本",
+    "validator": "validate_h3_prompt.py 可用性",
+    "previs": "C++ 预演工具链可用性",
+    "editing_backend": "Concat MCP / ffmpeg 实际可用项",
+    "ledger_writable": true,
+    "degradations": "降级项与原因留痕"
+  },
+  "host_profile": null,
   "rules": [
     "可复用资产（剧本、圣经、关键帧、已选 AV、字幕、LUT、EDL、封面）必须登记 asset_versions，命名遵守 asset_naming_rule；被替代版本标 supersedes，交付包中不得出现未登记或命名不合规的文件。",
     "上一阶段未 approved，下一阶段不得开工；skipped 必须填写 skip_reason 并经用户确认。",
     "text_rev 只在剧本内容实际变更时递增；体检、排版、错别字修正不单独升版。",
     "approved_by 必须写具体岗位或用户；不得写 auto/system。无人值守模式下自动通过的门禁记 user_delegated:<规则编号>（用户经 S0 模式声明授权），并注明自动通过的具体规则。",
     "history 只追加，不覆盖；每次状态变化记录时间、操作者、原因。",
-    "mode 与 current_checklist_stage 在 S0 声明（默认 supervised）；任何打断/上下文切换后先读 current_checklist_stage 回归清单位置（SKILL §0.0.3），被跳过且无 skip_reason 的清单阶段一律补做。"
+    "mode 与 current_checklist_stage 在 S0 声明（默认 supervised）；任何打断/上下文切换后先读 current_checklist_stage 回归清单位置（SKILL §0.0.3），被跳过且无 skip_reason 的清单阶段一律补做。",
+    "S0 必须先完成环境自检（SKILL §0.0.4）并把结果写入 host_profile；阻断项未解决不得进入生成类阶段，降级项必须留痕，禁止按作者主机假设静默执行。"
   ],
   "stages": [
     {
