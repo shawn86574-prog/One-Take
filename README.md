@@ -1,4 +1,4 @@
-# 一条过 · OneTake（AI Film Prompt Director）v2.27.0
+# 一条过 · OneTake（AI Film Prompt Director）v2.28.0
 
 > 案例看板：[docs/看板.html](docs/看板.html) ｜ 说明：[docs/一条过-OneTake-说明.md](docs/一条过-OneTake-说明.md)
 
