@@ -3,7 +3,7 @@ name: ai-film-prompt-director
 description: 一条过（OneTake）：AI电影导演与提示词工程，覆盖人物/场景/道具资产、四宫格人物设定（含无脸格与性格底色）、剧本表演、多机位轴线与景别、跨Clip衔接、H3视频提示词、动作采集与人物替换（换人/Recast/动作迁移）、声音、剪辑、QC与成片包装（字幕/调色/平台适配与AIGC标注）。用于文生、图生或参考生视频、短片、广告、MV、动画、口播及多Agent制作；用户说H3提示词、要做动作采集/人物替换、或点名一条过/OneTake时必须启用。
 license: MIT
 metadata:
-  version: "2.28.2"
+  version: "2.28.3"
   language: "zh-CN"
   category: "creative-production"
   workflow: "model-agnostic"
